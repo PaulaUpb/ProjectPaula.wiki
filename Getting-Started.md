@@ -19,3 +19,7 @@ Anything mentioning a _chat_ can be safely ignored. No such feature has actually
 
 ## Entrypoints
 The [Dockerfile](https://github.com/PaulaUpb/ProjectPaula/blob/master/ProjectPaula/src/ProjectPaula/Dockerfile) sets up the environment and exposes an HTTP server on port 50000. It launches [Program.Main](https://github.com/PaulaUpb/ProjectPaula/blob/master/ProjectPaula/src/ProjectPaula/Program.cs) which in turn sets up the HTTP server that then uses [Startup](https://github.com/PaulaUpb/ProjectPaula/blob/master/ProjectPaula/src/ProjectPaula/Startup.cs) for a second configuration phase.
+
+## IDEs
+
+You can use Visual Studio or JetBrains Rider for development. Visual Studio Code may also work.
