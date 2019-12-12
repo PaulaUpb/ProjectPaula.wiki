@@ -22,4 +22,4 @@ The [Dockerfile](https://github.com/PaulaUpb/ProjectPaula/blob/master/ProjectPau
 
 ## IDEs
 
-You can use Visual Studio or JetBrains Rider for development. Visual Studio Code may also work.
+You can use Visual Studio or JetBrains Rider (free for students) for development. Visual Studio Code may also work.
